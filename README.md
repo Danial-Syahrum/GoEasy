@@ -1,2 +1,1 @@
-An academic project for CSC 186
-
+An academic project for our 2nd Semester subject CSC186
